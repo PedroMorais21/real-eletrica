@@ -94,4 +94,44 @@ nav a:hover { color: var(--cor-destaque); }
   display: block;
   margin: 0 auto;
 }
+/* ===== RODAPÉ ===== */
+footer {
+  background: #0a1a3f;
+  border-top: 5px solid #ffcc00;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px 20px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+footer p {
+  margin: 4px 0;
+  color: #e0e6f0;
+}
+
+footer strong,
+footer h3,
+footer h4 {
+  color: #ffcc00;
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.logo-rodape {
+  height: 70px;
+  width: auto;
+  display: block;
+  margin: 0 auto 15px;
+}
 
