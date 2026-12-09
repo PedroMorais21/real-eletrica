@@ -168,4 +168,34 @@ footer a:hover {
 .marcas-logos img:hover {
   transform: scale(1.1);
 }
+/* ===== FILTROS ===== */
+.filtros {
+  display: flex;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto 30px;
+  flex-wrap: wrap;
+}
+
+.filtros input,
+.filtros select {
+  flex: 1;
+  min-width: 250px;
+  padding: 12px 15px;
+  border: 2px solid #d0d7e2;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+}
+
+.filtros input:focus,
+.filtros select:focus {
+  border-color: #ffcc00;
+  outline: none;
+}
+
+.filtros optgroup {
+  color: #0a1a3f;
+  font-weight: bold;
+}
 
