@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realeletrica.vercel.app/sitemap.xml
