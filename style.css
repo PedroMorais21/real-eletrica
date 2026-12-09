@@ -134,4 +134,38 @@ footer a:hover {
   display: block;
   margin: 0 auto 15px;
 }
+/* ===== MARCAS ===== */
+.marcas {
+  background: #0a1a3f;
+  border-top: 4px solid #ffcc00;
+  border-radius: 12px;
+  padding: 30px 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.marcas h3 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.marcas-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.marcas-logos img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.marcas-logos img:hover {
+  transform: scale(1.1);
+}
 
