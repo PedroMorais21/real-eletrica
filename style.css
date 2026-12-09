@@ -80,9 +80,18 @@ nav a:hover { color: var(--cor-destaque); }
   nav a { margin: 0 8px; font-size: .9rem; }
   .hero h1 { font-size: 1.8rem; }
 }
-.logo, .logo-footer { border-radius: 50%; }
-.logo { height: 60px; width: 60px; object-fit: cover; }
-.logo-footer { height: 90px; width: 90px; object-fit: cover; }
-.header { border-bottom: 3px solid var(--cor-destaque); }
-.footer { border-top: 6px solid var(--cor-destaque); }
-.slogan { color: var(--cor-destaque); letter-spacing: 4px; font-weight: bold; margin: 10px 0; }
+.logo {
+  height: 60px;
+  width: auto;
+  border-radius: 0;
+  object-fit: contain;
+  background: transparent;
+}
+
+.logo-rodape {
+  height: 70px;
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
