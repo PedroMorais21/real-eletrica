@@ -212,5 +212,23 @@
   </div>
 
   <script type="module" src="app.js"></script>
+<script>
+  fetch("/produtos.json?" + Date.now())
+    .then(r => r.json())
+    .then(produtos => {
+      const lista = document.getElementById("lista-produtos");
+      produtos.forEach(p => {
+        lista.innerHTML += `
+          <div style="background:#fff;border-radius:10px;padding:15px;box-shadow:0 2px 8px rgba(0,0,0,.15);text-align:center;">
+            <img src="${p.imagem}" alt="${p.nome}" style="width:100%;height:160px;object-fit:contain;">
+            <small style="color:#888;">${p.categoria}</small>
+            <h3 style="margin:8px 0;color:#0d0d0d;">${p.nome}</h3>
+            <p style="font-size:14px;color:#555;">${p.descricao}</p>
+          </div>`;
+      });
+    });
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
 </body>
 </html>
