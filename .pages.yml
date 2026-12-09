@@ -1,0 +1,24 @@
+media:
+  input: imagens
+  output: /imagens
+
+content:
+  - name: produtos
+    label: Produtos
+    type: file
+    path: produtos.json
+    format: json
+    list: true
+    fields:
+      - name: nome
+        label: Nome do produto
+        type: string
+      - name: categoria
+        label: Categoria
+        type: string
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: imagem
+        label: Foto
+        type: image
