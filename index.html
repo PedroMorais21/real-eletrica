@@ -63,14 +63,82 @@
 
 
   <!-- CATÁLOGO -->
-  <section id="catalogo" class="catalogo">
-    <div class="container">
-      <h2>Catálogo de Produtos</h2>
-      <div class="filtros">
-        <input type="text" id="busca" placeholder="🔍 Buscar produto...">
         <select id="filtroCategoria">
           <option value="">Todas as categorias</option>
+
+          <optgroup label="Cabos">
+            <option value="Cabos flexíveis">Cabos flexíveis</option>
+            <option value="Cabo aterramento">Cabo aterramento</option>
+            <option value="Cabo alumínio">Cabo alumínio</option>
+          </optgroup>
+
+          <optgroup label="Iluminação">
+            <option value="Lâmpada LED 9W">Lâmpada LED 9W</option>
+            <option value="Lâmpada LED 12W">Lâmpada LED 12W</option>
+            <option value="Lâmpada LED 20W">Lâmpada LED 20W</option>
+            <option value="Lâmpada LED 40W">Lâmpada LED 40W</option>
+            <option value="Lâmpada LED 50W">Lâmpada LED 50W</option>
+            <option value="Plafon embutir">Plafon embutir</option>
+            <option value="Plafon sobrepor">Plafon sobrepor</option>
+            <option value="Refletores LED">Refletores LED</option>
+            <option value="Boquilha">Boquilha</option>
+          </optgroup>
+
+          <optgroup label="Quadro de Distribuição">
+            <option value="Quadro embutir">Quadro embutir</option>
+            <option value="Quadro sobrepor">Quadro sobrepor</option>
+          </optgroup>
+
+          <optgroup label="Proteção">
+            <option value="Disjuntores">Disjuntores</option>
+            <option value="DPS">DPS</option>
+            <option value="IDR">IDR</option>
+            <option value="Barramento">Barramento</option>
+          </optgroup>
+
+          <optgroup label="Construção">
+            <option value="Caixa de luz PVC 4x2">Caixa de luz PVC 4x2</option>
+            <option value="Caixa de luz PVC 4x4">Caixa de luz PVC 4x4</option>
+            <option value="Mangueira corrugada">Mangueira corrugada</option>
+          </optgroup>
+
+          <optgroup label="Padrão de Energia">
+            <option value="Poste 7m bifásico">Poste 7m bifásico</option>
+            <option value="Poste 7m monofásico">Poste 7m monofásico</option>
+            <option value="Poste 5m bifásico">Poste 5m bifásico</option>
+            <option value="Poste 5m monofásico">Poste 5m monofásico</option>
+            <option value="Caixas para alvenaria">Caixas para alvenaria</option>
+          </optgroup>
+
+          <optgroup label="Tomadas e Interruptores">
+            <option value="Tomadas e Interruptores">Tomadas e Interruptores</option>
+          </optgroup>
+
+          <optgroup label="Terminais Elétricos">
+            <option value="Terminal tubular">Terminal tubular</option>
+            <option value="Terminal olhal">Terminal olhal</option>
+            <option value="Terminal macho e fêmea">Terminal macho e fêmea</option>
+          </optgroup>
+
+          <optgroup label="Conectores">
+            <option value="Parafuso fendido">Parafuso fendido</option>
+            <option value="Conector perfurante">Conector perfurante</option>
+            <option value="Conector haste">Conector haste</option>
+          </optgroup>
+
+          <optgroup label="Acessórios">
+            <option value="Fita isolante">Fita isolante</option>
+            <option value="Isolador de fase">Isolador de fase</option>
+            <option value="Abraçadeira">Abraçadeira</option>
+            <option value="Fita dupla face">Fita dupla face</option>
+          </optgroup>
+
+          <optgroup label="Hidráulicos">
+            <option value="Tubos PVC">Tubos PVC</option>
+            <option value="Acessórios hidráulicos">Acessórios hidráulicos</option>
+          </optgroup>
         </select>
+
       </div>
       <div id="listaProdutos" class="grid-produtos">
         <p class="carregando">Carregando produtos...</p>
