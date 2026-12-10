@@ -2,46 +2,78 @@
   {
     "nome": "Cabo Flexivel 750v 1,50mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Bobina de Cabo Elétrico 1,5mm.png"
   },
   {
     "nome": "Cabo Flexivel 750v 2,50mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Bobina de Cabo Preto 2,5mm em Destaque.png"
   },
   {
     "nome": "Cabo Flexivel 750v 4,00mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/d96b2717-2855-42ec-868e-a534228ba10f.jpeg"
   },
   {
     "nome": "Cabo Flexivel 750v 6,00mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Bobina de Cabo Elétrico 6,0mm.png"
   },
   {
     "nome": "Cabo Flexivel 750v 10,00mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Bobina de Cabo Preto 10,0mm.png"
   },
   {
     "nome": "Cabo Flexivel 750v 16,00mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Cabo elétrico preto 16,0mm enrolado.png"
   },
   {
     "nome": "Cabo Flexivel 750v 25,00mm",
     "categoria": "Cabos flexíveis",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Bobina de Cabo Preto 25,0mm.png"
   },
   {
     "nome": "Cabo cobre Nu 16,00",
     "categoria": "Cabo aterramento",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
     "imagem": "/imagens/Bobina de Cabo de Cobre Nu 16,0 mm².png"
   },
   {
-    "nome": "Lampada LED 9w",
+    "nome": "Lampada LED 9w e 12w",
     "categoria": "Lâmpada LED E27",
     "imagem": "/imagens/Lâmpada LED E27 Econômica.png"
+  },
+  {
+    "nome": "Lampada LED 20w a 50w",
+    "categoria": "Lâmpada LED E27",
+    "descricao": "Lâmpadas Led modelo bulbo Avant, Ourolux.",
+    "imagem": "/imagens/Lâmpada LED Branca com Base E27.png"
+  },
+  {
+    "nome": "Luminaria painel LED embutir",
+    "categoria": "Plafon embutir",
+    "descricao": "Modelos de 29x29 e 22x22",
+    "imagem": "/imagens/Painel LED Quadrado em Interior Moderno.png"
+  },
+  {
+    "nome": "Luminaria painel LED sobrepor",
+    "categoria": "Plafon sobrepor",
+    "descricao": "Modelos 29x29 e 22x22",
+    "imagem": "/imagens/Painel LED de Sobrepor em Ambiente Moderno.png"
+  },
+  {
+    "nome": "Refletor LED",
+    "categoria": "Refletores Led",
+    "descricao": "Refletores de LED para melhor iluminação. Modelos slim e modelos maiores com potencia 200w. ",
+    "imagem": "/imagens/Refletores LED Pretos 10W, 30W e 50W.png"
   }
 ]
