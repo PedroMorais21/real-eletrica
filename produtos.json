@@ -148,5 +148,11 @@
     "categoria": "Interruptores",
     "descricao": "Interruptores simples e duplo. Também tem a opção do interruptor com tomada de 10a e 20a. ",
     "imagem": "/imagens/Interruptores e tomada brancos elegantes.png"
+  },
+  {
+    "nome": "Terminal pré isolado",
+    "categoria": "Terminais Elétricos",
+    "descricao": "Temos terminais pré isolados modelos como olhal, pino, ilhós, fêmea, macho, garfo. \nAtendendo diversas bitolas de condutores. ",
+    "imagem": "/imagens/Terminais Elétricos Amarelos e Azuis.png"
   }
 ]
