@@ -106,5 +106,21 @@
     "categoria": "Proteção",
     "descricao": "Interruptor diferencial residual. Proteção contra fuga de corrente do sistema. ",
     "imagem": "/imagens/Disjuntor IDR Steck 2P 40A.png"
+  },
+  {
+    "nome": "Caixa de Luz PVC",
+    "categoria": "Construção",
+    "descricao": "Modelos 4x2, 4x4 e octogonal para teto. ",
+    "imagem": "/imagens/Caixas de Luz Amarelas em Destaque.png"
+  },
+  {
+    "nome": "Mangueira corrugada",
+    "categoria": "Construção",
+    "descricao": "Mangueira corrugada de 1/2, 3/4 e 1\". Fornecida em rolos de 25m e 50m.\nNossos modelos são anti chamas. ",
+    "imagem": "/imagens/Bobina de Mangueira Corrugada Fortlev.png"
+  },
+  {
+    "nome": "Padrão PPF bifásico com poste de 7m",
+    "categoria": "Padrão de energia"
   }
 ]
