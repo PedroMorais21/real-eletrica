@@ -335,7 +335,8 @@
   function enviar() {
     var nome = campo.value.trim();
     if (nome === "") { campo.focus(); return; }
-    var msg = "Olá! Meu nome é " + nome + ", vim pelo site e preciso de um orçamento.";
+    var msg = "Olá! Meu nome é " + nome + ", vim pelo site e preciso de um orçamento" + (produtoEscolhido ? " do produto: " + produtoEscolhido : "") + ".";
+    produtoEscolhido = "";
     var celular = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
     var link = celular
       ? "https://wa.me/" + numeroWhats + "?text=" + encodeURIComponent(msg)
