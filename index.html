@@ -246,20 +246,56 @@
       filtro?.addEventListener("change", mostrar);
       mostrar();
     });
-</script>
+<!-- JANELA DO WHATSAPP -->
+<div id="modalWhats" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:99999;align-items:center;justify-content:center;">
+  <div style="background:#111;border:2px solid #f5c400;border-radius:16px;padding:30px;width:90%;max-width:380px;text-align:center;font-family:inherit;">
+    <h3 style="color:#f5c400;margin:0 0 8px;font-size:22px;">⚡ Real Elétrica</h3>
+    <p style="color:#fff;margin:0 0 18px;">Olá! Qual é o seu nome?</p>
+    <input id="nomeCliente" type="text" placeholder="Digite seu nome" autocapitalize="words"
+      style="width:100%;padding:12px;border-radius:8px;border:none;font-size:16px;box-sizing:border-box;margin-bottom:18px;">
+    <button id="enviarWhats"
+      style="width:100%;padding:13px;background:#25d366;color:#fff;border:none;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer;">
+      Ir para o WhatsApp
+    </button>
+    <button id="fecharModal"
+      style="margin-top:10px;background:none;border:none;color:#aaa;cursor:pointer;font-size:14px;">
+      Cancelar
+    </button>
+  </div>
+</div>
 
-<script defer src="/_vercel/insights/script.js"></script>
 <script>
+  var numeroWhats = "5531990150056";
+  var modal = document.getElementById("modalWhats");
+  var campo = document.getElementById("nomeCliente");
+
   document.getElementById("btnWhats").addEventListener("click", function (e) {
     e.preventDefault();
-    var nome = prompt("Qual é o seu nome?");
-    if (!nome || nome.trim() === "") return;
-    var mensagem = "Olá! Meu nome é " + nome.trim() +
-      ", vim pelo site e preciso de um orçamento.";
-     window.location.href = "https://wa.me/5531990150056?text=" + encodeURIComponent(mensagem);
+    modal.style.display = "flex";
+    campo.value = "";
+    campo.focus();
+  });
 
+  // Primeira letra de cada nome em maiúscula
+  campo.addEventListener("input", function () {
+    campo.value = campo.value.replace(/(^|\s)\S/g, function (l) { return l.toUpperCase(); });
+  });
+
+  function enviar() {
+    var nome = campo.value.trim();
+    if (nome === "") { campo.focus(); return; }
+    var msg = "Olá! Meu nome é " + nome + ", vim pelo site e preciso de um orçamento.";
+    window.open("https://wa.me/" + numeroWhats + "?text=" + encodeURIComponent(msg), "_blank");
+    modal.style.display = "none";
+  }
+
+  document.getElementById("enviarWhats").addEventListener("click", enviar);
+  campo.addEventListener("keydown", function (e) { if (e.key === "Enter") enviar(); });
+  document.getElementById("fecharModal").addEventListener("click", function () {
+    modal.style.display = "none";
   });
 </script>
+
 
 </body>
 </html>
