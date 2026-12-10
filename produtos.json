@@ -2,49 +2,49 @@
   {
     "nome": "Cabo Flexivel 750v 1,50mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Bobina de Cabo Elétrico 1,5mm.png"
   },
   {
     "nome": "Cabo Flexivel 750v 2,50mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Bobina de Cabo Preto 2,5mm em Destaque.png"
   },
   {
     "nome": "Cabo Flexivel 750v 4,00mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/d96b2717-2855-42ec-868e-a534228ba10f.jpeg"
   },
   {
     "nome": "Cabo Flexivel 750v 6,00mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Bobina de Cabo Elétrico 6,0mm.png"
   },
   {
     "nome": "Cabo Flexivel 750v 10,00mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Bobina de Cabo Preto 10,0mm.png"
   },
   {
     "nome": "Cabo Flexivel 750v 16,00mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Cabo elétrico preto 16,0mm enrolado.png"
   },
   {
     "nome": "Cabo Flexivel 750v 25,00mm",
     "categoria": "Cabos flexíveis",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Bobina de Cabo Preto 25,0mm.png"
   },
   {
     "nome": "Cabo cobre Nu 16,00",
     "categoria": "Cabo aterramento",
-    "descricao": "Cabo flexível 750v de marca Corfio,SIL.",
+    "descricao": "Cabo flexível 750v de marca Corfio,SIL.\nFornecemos o cabo em todas as cores.",
     "imagem": "/imagens/Bobina de Cabo de Cobre Nu 16,0 mm².png"
   },
   {
@@ -75,5 +75,8 @@
     "categoria": "Refletores Led",
     "descricao": "Refletores de LED para melhor iluminação. Modelos slim e modelos maiores com potencia 200w. ",
     "imagem": "/imagens/Refletores LED Pretos 10W, 30W e 50W.png"
+  },
+  {
+    "nome": "Quadro distribuição"
   }
 ]
