@@ -249,6 +249,17 @@
 </script>
 
 <script defer src="/_vercel/insights/script.js"></script>
+<script>
+  document.getElementById("btnWhats").addEventListener("click", function (e) {
+    e.preventDefault();
+    var nome = prompt("Qual é o seu nome?");
+    if (!nome || nome.trim() === "") return;
+    var mensagem = "Olá! Meu nome é " + nome.trim() +
+      ", vim pelo site e preciso de um orçamento.";
+    window.open("https://wa.me/5531999999999?text=" +
+      encodeURIComponent(mensagem), "_blank");
+  });
+</script>
 
 </body>
 </html>
