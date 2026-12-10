@@ -87,5 +87,11 @@
     "categoria": "Quadro Sobrepor",
     "descricao": "Quadro de distribuição de sobrepor de 5 a 16 disjuntores. Ideal para paredes de drywall.",
     "imagem": "/imagens/Caixa de Distribuição Elétrica Sobrepor.png"
+  },
+  {
+    "nome": "Proteção",
+    "categoria": "Disjuntores",
+    "descricao": "Disjuntores monofásico e bifásico. De 10a até 63a. ",
+    "imagem": "/imagens/Disjuntores Steck Bifásico e Monofásico.png"
   }
 ]
