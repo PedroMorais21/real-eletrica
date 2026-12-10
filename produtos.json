@@ -38,5 +38,10 @@
     "nome": "Cabo cobre Nu 16,00",
     "categoria": "Cabo aterramento",
     "imagem": "/imagens/Bobina de Cabo de Cobre Nu 16,0 mm².png"
+  },
+  {
+    "nome": "Lampada LED 9w",
+    "categoria": "Lâmpada LED E27",
+    "imagem": "/imagens/Lâmpada LED E27 Econômica.png"
   }
 ]
