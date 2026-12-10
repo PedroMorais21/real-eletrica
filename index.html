@@ -18,13 +18,23 @@
     align-items: center !important;
     gap: 40px !important;
   }
-  .marcas-logos img {
-    width: 130px !important;
-    height: 50px !important;
-    max-height: 50px !important;
+    .marcas-logos img {
+    width: 150px !important;
+    height: 60px !important;
+    max-height: 60px !important;
     object-fit: contain !important;
     filter: brightness(0) invert(1) !important;
+    transition: transform .2s;
   }
+  /* Ajuste individual dos logos que parecem pequenos */
+  .marcas-logos img[alt="Grupo Intelli"] { transform: scale(1.8); }
+  .marcas-logos img[alt="Tramontina"]    { transform: scale(2.2); }
+  .marcas-logos img[alt="Foxlux"]        { transform: scale(1.6); }
+  .marcas-logos img[alt="Steck"]         { transform: scale(1.2); }
+  /* Ajuste dos logos que parecem grandes */
+  .marcas-logos img[alt="Avant"]         { transform: scale(0.8); }
+  .marcas-logos img[alt="Ourolux"]       { transform: scale(0.85); }
+
     header, nav, .header, .navbar, .menu, .topo,
   footer, .footer, .rodape,
   .marcas {
