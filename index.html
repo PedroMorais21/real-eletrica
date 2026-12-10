@@ -287,7 +287,12 @@
     var nome = campo.value.trim();
     if (nome === "") { campo.focus(); return; }
     var msg = "Olá! Meu nome é " + nome + ", vim pelo site e preciso de um orçamento.";
-    window.open("https://wa.me/" + numeroWhats + "?text=" + encodeURIComponent(msg), "_blank");
+    var celular = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    var link = celular
+      ? "https://wa.me/" + numeroWhats + "?text=" + encodeURIComponent(msg)
+      : "https://web.whatsapp.com/send?phone=" + numeroWhats + "&text=" + encodeURIComponent(msg);
+    window.open(link, "_blank");
+
     modal.style.display = "none";
   }
 
