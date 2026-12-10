@@ -154,5 +154,23 @@
     "categoria": "Terminais Elétricos",
     "descricao": "Temos terminais pré isolados modelos como olhal, pino, ilhós, fêmea, macho, garfo. \nAtendendo diversas bitolas de condutores. ",
     "imagem": "/imagens/Terminais Elétricos Amarelos e Azuis.png"
+  },
+  {
+    "nome": "Conector Fendido",
+    "categoria": "Conectores",
+    "descricao": "Conectores split bolt de emenda para cabos cobre ou alumínio. ",
+    "imagem": "/imagens/Conectores Elétricos Dourado e Prateado.png"
+  },
+  {
+    "nome": "Conector Perfurante",
+    "categoria": "Conectores",
+    "descricao": "Indicado para emendar cabos alumínio-cobre. Utilizado em entradas áreas de energia. ",
+    "imagem": "/imagens/Conector Perfurante Preto para Cabos Aéreos.png"
+  },
+  {
+    "nome": "Conector aterramento",
+    "categoria": "Conectores",
+    "descricao": "Conector de emenda cabo-cabo e cabo-haste para sistema de aterramento.",
+    "imagem": "/imagens/Conectores de Cabo em Cobre Texturizado.png"
   }
 ]
