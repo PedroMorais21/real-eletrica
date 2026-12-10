@@ -136,5 +136,11 @@
     "categoria": "Padrão de energia",
     "descricao": "Caixas de medição para instalar em alvenaria. ",
     "imagem": "/imagens/Caixas de Medição CEMIG CM-1 e CM-2.png"
+  },
+  {
+    "nome": "Tomada de 10a e 20a",
+    "categoria": "Tomadas e Interruptores",
+    "descricao": "Modelos de tomadas para 10a e 20a. Tomada simples, tomada dupla. ",
+    "imagem": "/imagens/Placas de Tomada Brancas Modernas.png"
   }
 ]
