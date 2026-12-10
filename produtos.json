@@ -89,20 +89,20 @@
     "imagem": "/imagens/Caixa de Distribuição Elétrica Sobrepor.png"
   },
   {
-    "nome": "Proteção",
-    "categoria": "Disjuntores",
+    "nome": "Disjuntores monofásicos e bifásicos",
+    "categoria": "Proteção",
     "descricao": "Disjuntores monofásico e bifásico. De 10a até 63a. ",
     "imagem": "/imagens/Disjuntores Steck Bifásico e Monofásico.png"
   },
   {
-    "nome": "Proteção",
-    "categoria": "DPS",
+    "nome": "DPS",
+    "categoria": "Proteção",
     "descricao": "Dispositivo de proteção contra surtos. Ideal para proteger equipamentos eletrônicos.",
     "imagem": "/imagens/Protetor de surtos Clamper DPS vermelho.png"
   },
   {
-    "nome": "Proteção",
-    "categoria": "IDR",
+    "nome": "IDR",
+    "categoria": "Proteção",
     "descricao": "Interruptor diferencial residual. Proteção contra fuga de corrente do sistema. ",
     "imagem": "/imagens/Disjuntor IDR Steck 2P 40A.png"
   }
