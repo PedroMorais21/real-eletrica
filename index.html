@@ -212,23 +212,49 @@
 
   </div>
 
-  <script type="module" src="app.js"></script>
 <script>
   fetch("/produtos.json?" + Date.now())
     .then(r => r.json())
     .then(produtos => {
-      const lista = document.getElementById("lista-produtos");
-      produtos.forEach(p => {
-        lista.innerHTML += `
+      const lista  = document.getElementById("lista-produtos");
+      const busca  = document.querySelector('input[placeholder*="Buscar"]');
+      const filtro = document.querySelector("select");
+      if (!lista) return;
+
+      // Coloca os produtos ABAIXO da barra de pesquisa
+      if (busca) busca.parentElement.after(lista);
+      lista.style.marginTop = "30px";
+
+      // Preenche o filtro com as categorias cadastradas
+      if (filtro) {
+        filtro.innerHTML = '<option value="">Todas as categorias</option>';
+        [...new Set(produtos.map(p => p.categoria).filter(Boolean))]
+          .forEach(c => filtro.innerHTML += `<option>${c}</option>`);
+      }
+
+      function mostrar() {
+        const texto = (busca?.value || "").toLowerCase();
+        const cat   = filtro?.value || "";
+        const itens = produtos.filter(p =>
+          (p.nome || "").toLowerCase().includes(texto) &&
+          (!cat || p.categoria === cat));
+
+        lista.innerHTML = itens.length ? itens.map(p => `
           <div style="background:#fff;border-radius:10px;padding:15px;box-shadow:0 2px 8px rgba(0,0,0,.15);text-align:center;">
-            <img src="${p.imagem}" alt="${p.nome}" style="width:100%;height:160px;object-fit:contain;">
-            <small style="color:#888;">${p.categoria}</small>
+            <img src="${p.imagem || ''}" alt="${p.nome}" style="width:100%;height:160px;object-fit:contain;">
+            <small style="color:#888;">${p.categoria || ''}</small>
             <h3 style="margin:8px 0;color:#0d0d0d;">${p.nome}</h3>
             <p style="font-size:14px;color:#555;">${p.descricao || ''}</p>
-          </div>`;
-      });
+          </div>`).join("")
+          : '<p style="grid-column:1/-1;text-align:center;">Nenhum produto encontrado.</p>';
+      }
+
+      busca?.addEventListener("input", mostrar);
+      filtro?.addEventListener("change", mostrar);
+      mostrar();
     });
 </script>
+
 <script defer src="/_vercel/insights/script.js"></script>
 
 </body>
