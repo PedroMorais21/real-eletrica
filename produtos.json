@@ -20,6 +20,11 @@
     "imagem": "/imagens/Bobina de Cabo Elétrico 6,0mm.png"
   },
   {
+    "nome": "Cabo Flexivel 750v 10,00mm",
+    "categoria": "Cabos flexíveis",
+    "imagem": "/imagens/Bobina de Cabo Preto 10,0mm.png"
+  },
+  {
     "nome": "Cabo cobre Nu 16,00",
     "categoria": "Cabo aterramento",
     "imagem": "/imagens/Bobina de Cabo de Cobre Nu 16,0 mm².png"
