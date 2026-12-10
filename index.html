@@ -247,6 +247,7 @@
       filtro?.addEventListener("change", mostrar);
       mostrar();
     });
+  </script>
 <!-- JANELA DO WHATSAPP -->
 <div id="modalWhats" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:99999;align-items:center;justify-content:center;">
   <div style="background:#111;border:2px solid #f5c400;border-radius:16px;padding:30px;width:90%;max-width:380px;text-align:center;font-family:inherit;">
@@ -258,7 +259,7 @@
       style="width:100%;padding:13px;background:#25d366;color:#fff;border:none;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer;">
       Ir para o WhatsApp
     </button>
-    <button id="fecharModal"
+            <button id="fecharWhats"
       style="margin-top:10px;background:none;border:none;color:#aaa;cursor:pointer;font-size:14px;">
       Cancelar
     </button>
@@ -292,7 +293,7 @@
 
   document.getElementById("enviarWhats").addEventListener("click", enviar);
   campo.addEventListener("keydown", function (e) { if (e.key === "Enter") enviar(); });
-  document.getElementById("fecharModal").addEventListener("click", function () {
+  document.getElementById("fecharWhats").addEventListener("click", function () {
     modal.style.display = "none";
   });
 </script>
