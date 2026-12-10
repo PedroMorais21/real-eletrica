@@ -142,5 +142,11 @@
     "categoria": "Tomadas",
     "descricao": "Modelos de tomadas para 10a e 20a. Tomada simples, tomada dupla. ",
     "imagem": "/imagens/Placas de Tomada Brancas Modernas.png"
+  },
+  {
+    "nome": "Interruptor",
+    "categoria": "Interruptores",
+    "descricao": "Interruptores simples e duplo. Também tem a opção do interruptor com tomada de 10a e 20a. ",
+    "imagem": "/imagens/Interruptores e tomada brancos elegantes.png"
   }
 ]
