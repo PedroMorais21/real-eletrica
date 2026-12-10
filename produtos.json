@@ -121,6 +121,8 @@
   },
   {
     "nome": "Padrão PPF bifásico com poste de 7m",
-    "categoria": "Padrão de energia"
+    "categoria": "Padrão de energia",
+    "descricao": "Padrão de energia CEMIG com caixa CM-2 para rede bifásica. ",
+    "imagem": "/imagens/Poste Galvanizado com Medidor Elétrico CEMIG.png"
   }
 ]
