@@ -77,6 +77,15 @@
     "imagem": "/imagens/Refletores LED Pretos 10W, 30W e 50W.png"
   },
   {
-    "nome": "Quadro distribuição"
+    "nome": "Quadro distribuição",
+    "categoria": "Quadro Embutir",
+    "descricao": "Quadro de distribuição de 5 a 16 disjuntores. Modelo para embutir em parede. ",
+    "imagem": "/imagens/Quadro de Distribuição Elétrica Aberto e Fechado.png"
+  },
+  {
+    "nome": "Quadro distribuição",
+    "categoria": "Quadro Sobrepor",
+    "descricao": "Quadro de distribuição de sobrepor de 5 a 16 disjuntores. Ideal para paredes de drywall.",
+    "imagem": "/imagens/Caixa de Distribuição Elétrica Sobrepor.png"
   }
 ]
