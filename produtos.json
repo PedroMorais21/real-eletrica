@@ -124,5 +124,17 @@
     "categoria": "Padrão de energia",
     "descricao": "Padrão de energia CEMIG com caixa CM-2 para rede bifásica em postes de 5m e 7m. Conforme a norma. ",
     "imagem": "/imagens/Poste Galvanizado com Medidor Elétrico CEMIG.png"
+  },
+  {
+    "nome": "Padrão PPF monofásico com poste de 7m e 5m",
+    "categoria": "Padrão de energia",
+    "descricao": "Padrão de energia CEMIG com caixa CM-1 para rede bifásica em postes de 5m e 7m. Conforme a norma. Nesse modelo temos opções com duas caixas. ",
+    "imagem": "/imagens/Poste Elétrico com Duas Caixas CEMIG.png"
+  },
+  {
+    "nome": "Caixas de medição CM-1 e CM-2",
+    "categoria": "Padrão de energia",
+    "descricao": "Caixas de medição para instalar em alvenaria. ",
+    "imagem": "/imagens/Caixas de Medição CEMIG CM-1 e CM-2.png"
   }
 ]
