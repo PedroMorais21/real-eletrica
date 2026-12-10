@@ -172,5 +172,10 @@
     "categoria": "Conectores",
     "descricao": "Conector de emenda cabo-cabo e cabo-haste para sistema de aterramento.",
     "imagem": "/imagens/Conectores de Cabo em Cobre Texturizado.png"
+  },
+  {
+    "nome": "Fita Isolante e Fita de Auto Fusão",
+    "categoria": "Acessórios",
+    "imagem": "/imagens/Três Rolos de Fita Isolante Preta.png"
   }
 ]
