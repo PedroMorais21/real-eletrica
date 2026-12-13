@@ -218,6 +218,7 @@
 
 <script>
   var produtoEscolhido = "";
+  window.LIMITE = 8;
 
   fetch("/produtos.json?" + Date.now())
     .then(r => r.json())
@@ -229,6 +230,11 @@
 
       if (busca) busca.parentElement.after(lista);
       lista.style.marginTop = "30px";
+      if (window.LIMITE) {
+        document.querySelector(".filtros").style.display = "none";
+        lista.insertAdjacentHTML("afterend",
+          '<div style="text-align:center;margin-top:35px;"><a href="produtos.html" class="btn">Ver todos os produtos</a></div>');
+      }
 
       if (filtro) {
         filtro.innerHTML = '<option value="">Todas as categorias</option>';
@@ -245,7 +251,7 @@
           (p.nome || "").toLowerCase().includes(texto) &&
           (!cat || p.categoria === cat));
 
-        lista.innerHTML = itensAtuais.length ? itensAtuais.map((p, i) => `
+        lista.innerHTML = itensAtuais.length ? itensAtuais.slice(0, window.LIMITE || itensAtuais.length).map(p, i) => `
           <div data-i="${i}" class="card-produto" style="background:#fff;border-radius:10px;padding:15px;box-shadow:0 2px 8px rgba(0,0,0,.15);text-align:center;cursor:pointer;transition:transform .2s;">
             <img src="${p.imagem || ''}" alt="${p.nome}" style="width:100%;height:160px;object-fit:contain;">
             <small style="color:#888;">${p.categoria || ''}</small>
