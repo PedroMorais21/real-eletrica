@@ -251,6 +251,11 @@
         itensAtuais = produtos.filter(p =>
           (p.nome || "").toLowerCase().includes(texto) &&
           (!cat || p.categoria === cat));
+          if (window.LIMITE) {
+          const vistos = new Set();
+          itensAtuais = itensAtuais.filter(p => !vistos.has(p.categoria) && vistos.add(p.categoria));
+        }
+
 
         lista.innerHTML = itensAtuais.length ? itensAtuais.slice(0, window.LIMITE || itensAtuais.length).map((p, i) => `
           <div data-i="${i}" class="card-produto" style="background:#fff;border-radius:10px;padding:15px;box-shadow:0 2px 8px rgba(0,0,0,.15);text-align:center;cursor:pointer;transition:transform .2s;">
