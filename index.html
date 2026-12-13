@@ -231,7 +231,8 @@
       if (busca) busca.parentElement.after(lista);
       lista.style.marginTop = "30px";
       if (window.LIMITE) {
-        document.querySelector(".filtros").style.display = "none";
+      if (busca) busca.style.display = "none";
+      if (filtro) filtro.style.display = "none";
         lista.insertAdjacentHTML("afterend",
           '<div style="text-align:center;margin-top:35px;"><a href="produtos.html" class="btn">Ver todos os produtos</a></div>');
       }
