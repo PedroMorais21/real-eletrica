@@ -102,6 +102,21 @@
   .bolinhas span { display:inline-block; width:12px; height:12px; margin:0 5px; border-radius:50%; background:#fff; opacity:.5; cursor:pointer; }
   .bolinhas span.ativa { background:#f5c400; opacity:1; }
   @media (max-width:768px) { .carrossel { aspect-ratio:16/9; } .seta { display:none; } }
+    /* Início menor para os banners aparecerem na tela */
+  #inicio {
+    min-height: auto !important;
+    height: auto !important;
+    padding: 150px 20px 50px !important;
+  }
+  .carrossel {
+    aspect-ratio: auto;
+    height: 38vh;
+  }
+  @media (max-width:768px) {
+    #inicio { padding: 120px 20px 35px !important; }
+    .carrossel { height: 28vh; }
+  }
+
 </style>
 
 <script>
