@@ -61,13 +61,13 @@
   },
   {
     "nome": "Luminaria painel LED embutir",
-    "categoria": "Plafon embutir",
+    "categoria": "Plafon",
     "descricao": "Modelos de 29x29 e 22x22",
     "imagem": "/imagens/Painel LED Quadrado em Interior Moderno.png"
   },
   {
     "nome": "Luminaria painel LED sobrepor",
-    "categoria": "Plafon sobrepor",
+    "categoria": "Plafon",
     "descricao": "Modelos 29x29 e 22x22",
     "imagem": "/imagens/Painel LED de Sobrepor em Ambiente Moderno.png"
   },
