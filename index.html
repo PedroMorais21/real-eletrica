@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <!-- Google tag (gtag.js) - Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18606993752"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18606993752');
+
+  // Conversão: clique no WhatsApp
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a');
+    if (link && /wa\.me|whatsapp/i.test(link.href)) {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18606993752/GZehCJ74ksMdENjiwKhF',
+        'value': 1.0,
+        'currency': 'BRL'
+      });
+    }
+  });
+</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Real Elétrica | Materiais Elétricos em Conceição do Mato Dentro - MG</title>
