@@ -233,6 +233,7 @@
   fetch("produtos.json?" + Date.now())
     .then(r => r.json())
     .then(produtos => {
+      produtos.forEach(p => { if (p.imagem) p.imagem = p.imagem.replace(/^\//, ""); });
       const lista  = document.getElementById("lista-produtos");
       const busca  = document.querySelector('input[placeholder*="Buscar"]');
       const filtro = document.querySelector("select");
