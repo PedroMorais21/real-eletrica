@@ -98,16 +98,6 @@
     </div>
   </header>
 
-  <!-- BANNER -->
-<section id="inicio" class="hero">
-  <div class="container">
-    <h1>Qualidade e variedade<br><span>em cada detalhe.</span></h1>
-    <p>Tudo para sua instalação elétrica. Materiais elétricos e industriais.</p>
-    <a href="#catalogo" class="btn">Ver Catálogo</a>
-  </div>
-</section>
-
-
   <!-- SOBRE -->
 <!-- CARROSSEL DE BANNERS -->
 <div class="carrossel">
@@ -135,20 +125,21 @@
   .bolinhas span { display:inline-block; width:12px; height:12px; margin:0 5px; border-radius:50%; background:#fff; opacity:.5; cursor:pointer; }
   .bolinhas span.ativa { background:#f5c400; opacity:1; }
   @media (max-width:768px) { .carrossel { aspect-ratio:16/9; } .seta { display:none; } }
-    /* Início menor para os banners aparecerem na tela */
+  /* Banner no topo, abaixo do menu */
+  .carrossel {
+    aspect-ratio: 2172/724 !important;
+    height: auto !important;
+    margin-top: 90px;
+  }
   #inicio {
     min-height: auto !important;
     height: auto !important;
-    padding: 150px 20px 50px !important;
-  }
-  .carrossel {
-    aspect-ratio: auto;
-    aspect-ratio: 2172/724 !important; height: auto !important;
+    padding: 50px 20px !important;
   }
   @media (max-width:768px) {
-    #inicio { padding: 120px 20px 35px !important; }
+    .carrossel { margin-top: 75px; }
+    #inicio { padding: 35px 20px !important; }
   }
-
 </style>
 
 <script>
@@ -167,6 +158,15 @@
     mostrar();
   })();
 </script>
+  <!-- BANNER -->
+<section id="inicio" class="hero">
+  <div class="container">
+    <h1>Qualidade e variedade<br><span>em cada detalhe.</span></h1>
+    <p>Tudo para sua instalação elétrica. Materiais elétricos e industriais.</p>
+    <a href="#catalogo" class="btn">Ver Catálogo</a>
+  </div>
+</section>
+
   <section id="sobre" class="sobre">
     <div class="container">
       <h2>Sobre a Empresa</h2>
@@ -444,6 +444,8 @@
       ? "https://wa.me/" + numeroWhats + "?text=" + encodeURIComponent(msg)
       : "https://web.whatsapp.com/send?phone=" + numeroWhats + "&text=" + encodeURIComponent(msg);
     window.open(link, "_blank");
+    gtag('event', 'conversion', {'send_to': 'AW-18606993752/GZehCJ74ksMdENjiwKhF','value': 1.0,'currency': 'BRL'});
+
 
     modal.style.display = "none";
   }
@@ -455,8 +457,5 @@
   });
 </script>
 
-import { inject } from "@vercel/analytics"
-
-inject()
 </body>
 </html>
