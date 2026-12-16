@@ -177,5 +177,17 @@
     "nome": "Fita Isolante e Fita de Auto Fusão",
     "categoria": "Acessórios",
     "imagem": "/imagens/Três Rolos de Fita Isolante Preta.png"
+  },
+  {
+    "nome": "Cabo flexivel PP 2x1,5",
+    "categoria": "Cabos flexíveis",
+    "descricao": "Cabo multipolar de duas vias com condutores de cobre flexível (Classe 5) e capa externa de proteção, indicado para ligações móveis ou fixas, extensões, eletrodomésticos e ferramentas elétricas",
+    "imagem": "/imagens/Bobina de Cabo Preto com Detalhe Interno.png"
+  },
+  {
+    "nome": "Cabo flexivel PP 2x2,5",
+    "categoria": "Cabos flexíveis",
+    "descricao": "Cabo multipolar de duas vias com condutores de cobre flexível (Classe 5) e capa externa de proteção, indicado para ligações móveis ou fixas, extensões, eletrodomésticos e ferramentas elétricas",
+    "imagem": "/imagens/Bobina de Cabo Preto com Detalhe Interno-1.png"
   }
 ]
