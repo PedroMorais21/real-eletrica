@@ -230,7 +230,7 @@
   var produtoEscolhido = "";
     window.LIMITE = 0;
 
-  fetch("/produtos.json?" + Date.now())
+  fetch("produtos.json?" + Date.now())
     .then(r => r.json())
     .then(produtos => {
       const lista  = document.getElementById("lista-produtos");
